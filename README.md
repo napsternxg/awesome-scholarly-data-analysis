@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [OpenAlex Scientific Research MCP](https://github.com/theluckystrike/openalex-scientific-research-mcp) - Open-source MCP server for querying 250M+ OpenAlex works, authors, institutions, citation trends, and funders.
 
 ## Tools for collecting open access papers
 
