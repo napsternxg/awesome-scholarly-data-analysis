@@ -142,6 +142,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [CitationTree](https://citationtree.org)
 * [CitationGraph](https://CitationGraph.org)
 * [Retracted Papers and Citation Integrity Graph](https://huggingface.co/datasets/ashesborn6/retracted-papers-citation-integrity-graph) - 98,868 paper records and 144,814 citation edges with source-attributed retraction status (OpenAlex, Crossref, Retraction Watch) for 197 retracted works. CC0, JSONL.
+* [Tomesphere Snapshot v2026.08](https://huggingface.co/datasets/MonishSoundarRaj1/tomesphere-v2026.08) - 8.6M arXiv and biomedical (PMC, bioRxiv, medRxiv) papers in Parquet, with 5.7M full texts, 64.5M citation edges within the corpus, short LLM summaries, and links to genes, clinical trials and PDB entries. Code and offline search tools on [GitHub](https://github.com/MonishSoundarRaj/tomesphere).
 
 ## Peer Review
 
