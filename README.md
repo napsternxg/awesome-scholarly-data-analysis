@@ -470,6 +470,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [metaknowledge - A Python library for doing bibliometric and network analysis in science and health policy research](https://github.com/networks-lab/metaknowledge)
 * [PubMedPortable - PubMed to Postgres](https://github.com/KerstenDoering/PubMedPortable)
 * [medic - Parsing MEDLINE and storing into a DB](https://github.com/fnl/medic)
+* [OpenAlex Research Monitor](https://github.com/rxlee123/openalex-research-monitor)
 
 ## Tools for classifying research papers
 
