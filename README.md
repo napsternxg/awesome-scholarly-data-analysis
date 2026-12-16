@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [HypePaper - Look up state-of-the-art results per benchmark with the paper behind each, read an analysis of each new arXiv paper, and see whether its code is released; remote MCP server for AI agents; free to read, paid plans available](https://hypepaper.app)
 
 ## Tools for collecting open access papers
 
