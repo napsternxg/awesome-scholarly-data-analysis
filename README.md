@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [ScienceEcosystem - free, open-source ecosystem for science on OpenAlex: paper, author, journal, institution and topic pages linked to data, code and citation contexts, with a citation network, reference library and PDF reader](https://scienceecosystem.org/)
 
 ## Tools for collecting open access papers
 
