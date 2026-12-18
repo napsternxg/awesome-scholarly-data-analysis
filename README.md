@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [ScrapingRabbit Google Scholar Profile Viewer - free web tool showing an author's citations, h-index, i10-index and articles with citation counts](https://scrapingrabbit.com/free-tools/google-scholar-profile)
 
 ## Tools for collecting open access papers
 
