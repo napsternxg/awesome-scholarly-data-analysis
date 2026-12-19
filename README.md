@@ -142,6 +142,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [CitationTree](https://citationtree.org)
 * [CitationGraph](https://CitationGraph.org)
 * [Retracted Papers and Citation Integrity Graph](https://huggingface.co/datasets/ashesborn6/retracted-papers-citation-integrity-graph) - 98,868 paper records and 144,814 citation edges with source-attributed retraction status (OpenAlex, Crossref, Retraction Watch) for 197 retracted works. CC0, JSONL.
+* [Biomedical Journals Citation Record](https://doi.org/10.5281/zenodo.25008402) - Citation counts for 7,930 biomedical journals, derived from OpenCitations (8 December 2026 snapshot). CC0. Also on [Kaggle](https://www.kaggle.com/datasets/biomedicalpub/biomedical-journals-citation-record-cc0), [Hugging Face](https://huggingface.co/datasets/BiomedicalPub/biomedical-journals-citation-record) and [GitHub](https://github.com/BioMedicalProject/biomedical-journals-citation-record).
 
 ## Peer Review
 
