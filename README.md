@@ -507,6 +507,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [CrossRef Reference Matching code and evaluation data](https://github.com/CrossRef/reference-matching-evaluation)
 * [Citation style classifier and evaluation data](https://gitlab.com/crossref/citation_style_classifier)
 * [refextract - extracting references used in scholarly communication](https://github.com/inspirehep/refextract)
+* [Kinetix DOI to BibTeX & RIS Converter](https://kinetix.software/tools/bibtex-ris-from-doi) - Browser-only tool that resolves DOIs via Crossref metadata into BibTeX and RIS citation records.
 
 ## Publication and Publisher Info
 
