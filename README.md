@@ -511,6 +511,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 ## Publication and Publisher Info
 
 * [Interactive sheet for deciding publication strategy and open science](https://docs.google.com/spreadsheets/d/1ALIr6i-ufawnR1_tZBbF_Io7ihWpLZKBOD0aLhRRp0U/edit#gid=165846403) - [Tweet](https://twitter.com/jeroenbosman/status/1492876367976968193)
+* [Journal Atlas](https://github.com/Zaious/journal-atlas) - Open data on 900+ journals and conferences, one Markdown file per venue: length limits, fees, AI-use rules, reviewer expectations, with sources or a marked blank - [website](https://journal-atlas.chroniclecore.com), [paper](https://doi.org/10.1145/3805696.3846515)
 
 ## Author Name Disambiguation
 * [Bibliographic Entity Automatic Recognition and Disambiguation](https://github.com/inspirehep/beard) - [paper](https://arxiv.org/abs/1508.07744)
