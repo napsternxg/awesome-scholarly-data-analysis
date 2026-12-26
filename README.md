@@ -205,6 +205,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [Network-Data-Career-Transitions - two anonymized network datasets of post-PhD career transitions and trajectories in computing research](https://github.com/GemsLab/Network-Data-Career-Transitions)
 * [Open dataset of scholars on Twitter - 500K OpenAlex Author ID to Twitter User Id](https://zenodo.org/record/7013518#.ZAsZei9Xac4)
 * [Gender Inequities in the Online Dissemination of Scholars’ Work](https://github.com/LINK-NU/PNAS-Online-Dissemination-Gender)
+* [h-index Percentiles by Field and Career Stage](https://doi.org/10.5281/zenodo.25645435) - Counts of OpenAlex authors by subfield, year of first paper and h-index, with percentiles and 95% intervals for 249 subfields. CC BY 4.0, CSV.
 
 ## Author name disambiguation
 * [INSPIRE dataset](https://github.com/glouppe/paper-author-disambiguation)
