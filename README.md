@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [arXiv API Query Builder and Version Lookup](https://agentparts.dev/tools/arxiv-api/#request)
 
 ## Tools for collecting open access papers
 
