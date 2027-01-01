@@ -462,6 +462,7 @@ Available online at https://shubhanshu.com/awesome-scholarly-data-analysis/
 * [ACM Digital Library](https://dl.acm.org/)
 * [SixSentences - self-hostable workspace for boolean literature search, screening, data analysis and writing, running searches offline against versioned local snapshots of the corpus](https://github.com/SixSentences/sixsentences)
 * [Researchers Friend: Bibliometric Analysis](https://researchersfriend.org/bibliometric-analysis/)
+* [Firecrawl](https://www.firecrawl.dev/?utm_source=awesome-scholarly-data-analysis&utm_medium=integration) - Scrape web pages and PDFs to Markdown, and search papers or look up DOIs in Crossref and Unpaywall through [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/research?utm_source=awesome-scholarly-data-analysis&utm_medium=integration).
 
 ## Tools for collecting open access papers
 
